@@ -7,6 +7,10 @@ package release may support more than one measurement contract.
 
 ## [Unreleased]
 
+- Require pypdf 7.2.0 or later within 7.x for the PDF reader fix in
+  [GHSA-vxwm-8m4v-3m2w](https://github.com/advisories/GHSA-vxwm-8m4v-3m2w).
+  PDF results record the installed reader version. No scoring rules changed.
+
 ## [0.8.1] - 2026-11-15
 
 - Word-derived recognition (adapter `hhs-word-derived-html-adapter@0.2.0`):
