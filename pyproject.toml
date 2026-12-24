@@ -13,7 +13,7 @@ authors = [{ name = "Agile Six Applications, Inc." }]
 requires-python = ">=3.11"
 dependencies = [
   "pdfplumber>=0.11,<1",
-  "pypdf>=5,<7",
+  "pypdf>=7.2.0,<8",
 ]
 
 [project.urls]
